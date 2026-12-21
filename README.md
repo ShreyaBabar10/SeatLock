@@ -483,6 +483,61 @@ Tests must be executed against an isolated development database because they mod
 - Environment-based secret management.
 - Centralized error handling.
 
+
+
+## Application Screenshots
+
+### Customer Portal
+
+#### Homepage
+
+![SeatLock Homepage](screenshots/homepage.png)
+
+#### Event Discovery and Browsing
+
+![Explore Events](screenshots/events.png)
+
+![Event Browsing](screenshots/events1.png)
+
+#### Checkout and Reservation Timer
+
+![Checkout](screenshots/checkout.png)
+
+#### Payment Interface
+
+![Payment Interface](screenshots/payment.png)
+
+#### Booking Confirmation
+
+![Booking Confirmation](screenshots/confirmation.png)
+
+#### My Bookings
+
+![My Bookings](screenshots/my-bookings.png)
+
+![Booking Details](screenshots/my-bookings1.png)
+
+### Administrator Portal
+
+#### Dashboard and Analytics
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+![Dashboard Analytics](screenshots/admin-dashboard1.png)
+
+#### Event Management
+
+![Manage Events](screenshots/ManageEvents.png)
+
+#### Event Creation
+
+![Create Event](screenshots/CreateEvents.png)
+
+#### Customer Booking Management
+
+![Customer Bookings](screenshots/bookings.png)
+
+
 ## AI-Assisted Development
 
 Code0 was used to review concurrency-sensitive components and evaluate implementation correctness.
