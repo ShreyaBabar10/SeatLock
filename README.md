@@ -1,4 +1,4 @@
-
+﻿
 ## Project Overview
 
 SeatLock addresses the challenges of concurrent event ticket booking, where multiple users may attempt to reserve the same seat simultaneously.
@@ -225,42 +225,42 @@ Unique indexes, conditional updates, and replica-set transactions are used to ma
 
 ```text
 SeatLock/
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── jobs/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── queues/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   ├── sockets/
-│   │   ├── utils/
-│   │   ├── validators/
-│   │   ├── workers/
-│   │   ├── app.js
-│   │   └── server.js
-│   ├── scripts/
-│   ├── tests/
-│   ├── Dockerfile
-│   └── .env.example
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── hooks/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── utils/
-│   └── .env.example
-├── docker/
-│   ├── elasticmq/
-│   └── nginx/
-├── docker-compose.yml
-├── CODE0_USAGE.md
-└── README.md
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ config/
+â”‚   â”‚   â”œâ”€â”€ controllers/
+â”‚   â”‚   â”œâ”€â”€ jobs/
+â”‚   â”‚   â”œâ”€â”€ middleware/
+â”‚   â”‚   â”œâ”€â”€ models/
+â”‚   â”‚   â”œâ”€â”€ queues/
+â”‚   â”‚   â”œâ”€â”€ routes/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â”œâ”€â”€ sockets/
+â”‚   â”‚   â”œâ”€â”€ utils/
+â”‚   â”‚   â”œâ”€â”€ validators/
+â”‚   â”‚   â”œâ”€â”€ workers/
+â”‚   â”‚   â”œâ”€â”€ app.js
+â”‚   â”‚   â””â”€â”€ server.js
+â”‚   â”œâ”€â”€ scripts/
+â”‚   â”œâ”€â”€ tests/
+â”‚   â”œâ”€â”€ Dockerfile
+â”‚   â””â”€â”€ .env.example
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â”œâ”€â”€ context/
+â”‚   â”‚   â”œâ”€â”€ hooks/
+â”‚   â”‚   â”œâ”€â”€ pages/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â””â”€â”€ utils/
+â”‚   â””â”€â”€ .env.example
+â”œâ”€â”€ docker/
+â”‚   â”œâ”€â”€ elasticmq/
+â”‚   â””â”€â”€ nginx/
+â”œâ”€â”€ docker-compose.yml
+â”œâ”€â”€ CODE0_USAGE.md
+â””â”€â”€ README.md
 ```
 
 ## Installation and Setup
@@ -568,7 +568,6 @@ Detailed documentation is available in [CODE0_USAGE.md](CODE0_USAGE.md).
 - One QR ticket represents all seats within a booking.
 - Event-time restrictions for ticket entry are not implemented.
 - Verifying administrator identity is not recorded in the ticket.
-- Distributed concurrency test results require recorded execution.
 - Production-level security auditing and monitoring remain future work.
 
 ## Future Enhancements
