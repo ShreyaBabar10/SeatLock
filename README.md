@@ -424,6 +424,7 @@ These results demonstrate concurrency correctness under the tested workload. The
 
 The tests used overlapping requests from a single authenticated customer account.
 
+
 ### Functional Testing
 
 | Test Scenario | Status |
@@ -440,9 +441,12 @@ The tests used overlapping requests from a single authenticated customer account
 | Outbox event publishing | Passed |
 | Asynchronous QR ticket generation | Passed |
 | Sequential duplicate QR entry rejection | Passed |
-| Distributed reservation testing | Results pending |
-| Distributed payment testing | Results pending |
-| Concurrent QR entry testing | Results pending |
+| Multi-instance backend deployment | Passed |
+| API gateway health check | Passed |
+| Distributed reservation testing | Passed |
+| Distributed payment testing | Passed |
+| Concurrent QR entry testing | Passed |
+
 
 ### Running Test Scripts
 
