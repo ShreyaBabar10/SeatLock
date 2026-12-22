@@ -1,4 +1,10 @@
 ﻿
+# SeatLock
+
+### High-Concurrency Ticketing Platform
+
+A scalable, high-concurrency event ticketing platform leveraging the MERN stack, designed to ensure booking consistency, prevent double bookings, and handle concurrent user traffic through atomic seat locking, real-time inventory synchronization, time-bound reservations, and asynchronous processing.
+
 ## Project Overview
 
 SeatLock addresses the challenges of concurrent event ticket booking, where multiple users may attempt to reserve the same seat simultaneously.
@@ -225,42 +231,44 @@ Unique indexes, conditional updates, and replica-set transactions are used to ma
 
 ```text
 SeatLock/
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ config/
-â”‚   â”‚   â”œâ”€â”€ controllers/
-â”‚   â”‚   â”œâ”€â”€ jobs/
-â”‚   â”‚   â”œâ”€â”€ middleware/
-â”‚   â”‚   â”œâ”€â”€ models/
-â”‚   â”‚   â”œâ”€â”€ queues/
-â”‚   â”‚   â”œâ”€â”€ routes/
-â”‚   â”‚   â”œâ”€â”€ services/
-â”‚   â”‚   â”œâ”€â”€ sockets/
-â”‚   â”‚   â”œâ”€â”€ utils/
-â”‚   â”‚   â”œâ”€â”€ validators/
-â”‚   â”‚   â”œâ”€â”€ workers/
-â”‚   â”‚   â”œâ”€â”€ app.js
-â”‚   â”‚   â””â”€â”€ server.js
-â”‚   â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ tests/
-â”‚   â”œâ”€â”€ Dockerfile
-â”‚   â””â”€â”€ .env.example
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ context/
-â”‚   â”‚   â”œâ”€â”€ hooks/
-â”‚   â”‚   â”œâ”€â”€ pages/
-â”‚   â”‚   â”œâ”€â”€ services/
-â”‚   â”‚   â””â”€â”€ utils/
-â”‚   â””â”€â”€ .env.example
-â”œâ”€â”€ docker/
-â”‚   â”œâ”€â”€ elasticmq/
-â”‚   â””â”€â”€ nginx/
-â”œâ”€â”€ docker-compose.yml
-â”œâ”€â”€ CODE0_USAGE.md
-â””â”€â”€ README.md
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── jobs/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── queues/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── sockets/
+│   │   ├── utils/
+│   │   ├── validators/
+│   │   ├── workers/
+│   │   ├── app.js
+│   │   └── server.js
+│   ├── scripts/
+│   ├── tests/
+│   ├── Dockerfile
+│   └── .env.example
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── hooks/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── utils/
+│   └── .env.example
+├── docker/
+│   ├── elasticmq/
+│   └── nginx/
+├── screenshots/
+├── docker-compose.yml
+├── .gitignore
+├── CODE0_USAGE.md
+└── README.md
 ```
 
 ## Installation and Setup
@@ -424,7 +432,6 @@ These results demonstrate concurrency correctness under the tested workload. The
 
 The tests used overlapping requests from a single authenticated customer account.
 
-
 ### Functional Testing
 
 | Test Scenario | Status |
@@ -446,7 +453,6 @@ The tests used overlapping requests from a single authenticated customer account
 | Distributed reservation testing | Passed |
 | Distributed payment testing | Passed |
 | Concurrent QR entry testing | Passed |
-
 
 ### Running Test Scripts
 
@@ -487,8 +493,6 @@ Tests must be executed against an isolated development database because they mod
 - Environment-based secret management.
 - Centralized error handling.
 
-
-
 ## Application Screenshots
 
 ### Customer Portal
@@ -503,6 +507,12 @@ Tests must be executed against an isolated development database because they mod
 
 ![Event Browsing](screenshots/events1.png)
 
+#### Interactive Seat Selection
+
+Interactive seating map with real-time seat availability, seating categories, and reservation controls.
+
+![Interactive Seat Selection](screenshots/seat-selection.png)
+
 #### Checkout and Reservation Timer
 
 ![Checkout](screenshots/checkout.png)
@@ -510,6 +520,12 @@ Tests must be executed against an isolated development database because they mod
 #### Payment Interface
 
 ![Payment Interface](screenshots/payment.png)
+
+#### QR-Based Simulated Payment
+
+Demonstration of the QR-based payment interface with a reservation countdown, server-validated pricing, and order summary. No real financial transactions are initiated.
+
+![QR-Based Simulated Payment](screenshots/qr-payment.png)
 
 #### Booking Confirmation
 
@@ -541,6 +557,17 @@ Tests must be executed against an isolated development database because they mod
 
 ![Customer Bookings](screenshots/bookings.png)
 
+#### QR Ticket Validation
+
+Administrators can scan or upload a customer's QR ticket, validate its authenticity, and verify its eligibility for the selected event.
+
+![QR Ticket Validation](screenshots/qr-verification.png)
+
+#### Successful Entry Approval
+
+After successful validation, the administrator confirms entry. The ticket is atomically marked as USED to prevent duplicate entry.
+
+![Successful Entry Approval](screenshots/entry-approved.png)
 
 ## AI-Assisted Development
 
