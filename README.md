@@ -511,7 +511,7 @@ Tests must be executed against an isolated development database because they mod
 
 Interactive seating map with real-time seat availability, seating categories, and reservation controls.
 
-![Interactive Seat Selection](screenshots/seat-selection.png)
+![Interactive Seat Selection](screenshots/seat-selection.png.png)
 
 #### Checkout and Reservation Timer
 
@@ -525,7 +525,7 @@ Interactive seating map with real-time seat availability, seating categories, an
 
 Demonstration of the QR-based payment interface with a reservation countdown, server-validated pricing, and order summary. No real financial transactions are initiated.
 
-![QR-Based Simulated Payment](screenshots/qr-payment.png)
+![QR-Based Simulated Payment](screenshots/QR.verification.png)
 
 #### Booking Confirmation
 
@@ -561,13 +561,13 @@ Demonstration of the QR-based payment interface with a reservation countdown, se
 
 Administrators can scan or upload a customer's QR ticket, validate its authenticity, and verify its eligibility for the selected event.
 
-![QR Ticket Validation](screenshots/qr-verification.png)
+![QR Ticket Validation](screenshots/Verification.png.png)
 
 #### Successful Entry Approval
 
 After successful validation, the administrator confirms entry. The ticket is atomically marked as USED to prevent duplicate entry.
 
-![Successful Entry Approval](screenshots/entry-approved.png)
+![Successful Entry Approval](screenshots/verification1.png.png)
 
 ## AI-Assisted Development
 
@@ -616,3 +616,4 @@ Final-year B.Tech Computer Engineering
 MIT Academy of Engineering, Pune
 
 GitHub: [ShreyaBabar10](https://github.com/ShreyaBabar10)
+
